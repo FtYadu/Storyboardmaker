@@ -1,0 +1,5 @@
+{
+  "name": "StoryForge AI",
+  "description": "Transform one-liners, scripts, and media into comprehensive visual storyboards with animation prompts using Gemini Pro and Thinking models.",
+  "requestFramePermissions": []
+}
